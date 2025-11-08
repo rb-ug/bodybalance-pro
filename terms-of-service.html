@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BodyBalance Pro - Your Health Companion</title>
+    <meta name="description" content="BodyBalance Pro BMI Calculator - Track your health with our modern, privacy-focused app.">
+    <meta name="keywords" content="BMI calculator, health, fitness, privacy policy, terms of service, support">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+        }
+        
+        .section-fade {
+            background: linear-gradient(to bottom, transparent, #f8fafc);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translate(0, 0px); }
+            50% { transform: translate(0, -15px); }
+            100% { transform: translate(0, -0px); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .policy-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .policy-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .active-tab {
+            background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                    <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">BodyBalance Pro</h1>
+                        <p class="text-indigo-100 text-sm">Your Health Companion</p>
+                    </div>
+                </div>
+                <nav class="flex space-x-1 bg-white/10 rounded-full p-1">
+                    <a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium transition">Home</a>
+                    <a href="privacy-policy.html" class="px-4 py-2 rounded-full text-sm font-medium transition">Privacy Policy</a>
+                    <a href="terms-of-service.html" class="px-4 py-2 rounded-full text-sm font-medium transition active-tab">Terms of Service</a>
+                    <a href="support.html" class="px-4 py-2 rounded-full text-sm font-medium transition">Support</a>
+                </nav>
+                <a href="#" class="hidden md:block bg-white text-indigo-600 px-6 py-2 rounded-full font-semibold shadow-lg hover:bg-gray-100 transition duration-300 mt-4 md:mt-0">
+                    Download App
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <div id="page-content">
+        <!-- Terms of Service Page -->
+            <!-- Hero Section -->
+            <section class="gradient-bg text-white py-16 relative overflow-hidden">
+                <div class="absolute inset-0 overflow-hidden">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-white opacity-10 rounded-full"></div>
+                    <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-white opacity-10 rounded-full"></div>
+                </div>
+                <div class="container mx-auto px-4 text-center relative z-10">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Terms of Service</h1>
+                    <p class="text-xl max-w-2xl mx-auto text-indigo-100">
+                        Please read these terms carefully before using BodyBalance Pro.
+                    </p>
+                </div>
+                <div class="absolute bottom-0 left-0 w-full section-fade h-16"></div>
+            </section>
+
+            <!-- Last Updated -->
+            <section class="bg-white py-6 border-b">
+                <div class="container mx-auto px-4">
+                    <div class="max-w-4xl mx-auto text-center">
+                        <p class="text-gray-600"><span class="font-semibold">Last Updated:</span> November 15, 2023</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Content -->
+            <div class="container mx-auto px-4 py-12">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Agreement -->
+                    <section class="mb-12 fade-in">
+                        <div class="bg-white rounded-2xl shadow-lg p-8 policy-card">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">1. Agreement to Terms</h2>
+                            <p class="text-gray-600 mb-4">
+                                By accessing or using BodyBalance Pro, you agree to be bound by these Terms of Service and all applicable laws and regulations. 
+                                If you do not agree with any of these terms, you are prohibited from using our application.
+                            </p>
+                            <p class="text-gray-600">
+                                We may modify these terms at any time, and such modifications will be effective immediately upon posting. 
+                                Your continued use of the app constitutes acceptance of the modified terms.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- Use License -->
+                    <section class="mb-12 fade-in">
+                        <div class="bg-white rounded-2xl shadow-lg p-8 policy-card">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">2. Use License</h2>
+                            <p class="text-gray-600 mb-4">
+                                We grant you a personal, non-exclusive, non-transferable, limited license to use BodyBalance Pro for your personal, non-commercial purposes.
+                            </p>
+                            <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 mt-4">
+                                <div class="flex items-start">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-600 mt-1 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z" />
+                                    </svg>
+                                    <div>
+                                        <h3 class="font-bold text-amber-800 text-lg">Restrictions</h3>
+                                        <p class="text-amber-700 mt-1">
+                                            You may not: copy, modify, distribute, sell, or lease any part of our app; reverse engineer or attempt to extract source code; 
+                                            use the app for any illegal purpose; or misuse the app in any way that could damage, disable, or impair the service.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Disclaimer -->
+                    <section class="mb-12 fade-in">
+                        <div class="bg-white rounded-2xl shadow-lg p-8 policy-card">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">3. Medical Disclaimer</h2>
+                            <div class="bg-red-50 border border-red-200 rounded-xl p-6">
+                                <div class="flex items-start">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600 mt-1 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                    <div>
+                                        <h3 class="font-bold text-red-800 text-lg">Important Notice</h3>
+                                        <p class="text-red-700 mt-1">
+                                            BodyBalance Pro is designed for informational purposes only and is not a medical device. 
+                                            The BMI calculations and other health information provided by the app should not be considered medical advice.
+                                        </p>
+                                        <p class="text-red-700 mt-3">
+                                            Always consult with a qualified healthcare professional for medical advice, diagnosis, or treatment. 
+                                            Do not disregard professional medical advice or delay seeking it because of something you have read or calculated using this app.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- User Responsibilities -->
+                    <section class="mb-12 fade-in">
+                        <div class="bg-white rounded-2xl shadow-lg p-8 policy-card">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">4. User Responsibilities</h2>
+                            <p class="text-gray-600 mb-4">
+                                You are responsible for:
+                            </p>
+                            <ul class="list-disc pl-5 text-gray-600 space-y-2">
+                                <li>Maintaining the confidentiality of any information associated with your account</li>
+                                <li>All activities that occur under your account</li>
+                                <li>Providing accurate information when using the app</li>
+                                <li>Using the app in compliance with all applicable laws</li>
+                                <li>Ensuring your use of the app does not violate any third-party rights</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <!-- Termination -->
+                    <section class="mb-12 fade-in">
+                        <div class="bg-white rounded-2xl shadow-lg p-8 policy-card">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">5. Termination</h2>
+                            <p class="text-gray-600">
+                                We may terminate or suspend your access to BodyBalance Pro immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms. 
+                                Upon termination, your right to use the app will cease immediately.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- Contact -->
+                    <section class="fade-in">
+                        <div class="bg-indigo-50 border border-indigo-100 rounded-2xl p-8 text-center">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4">Questions About Our Terms?</h2>
+                            <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
+                                If you have any questions about these Terms of Service, please contact us.
+                            </p>
+                            <div class="bg-white rounded-xl p-6 max-w-md mx-auto shadow-sm">
+                                <p class="text-indigo-600 font-semibold text-lg">rwothomiobrian56@gmail.com</p>
+                                <p class="text-gray-500 mt-2">We'll respond as soon as possible</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold">BodyBalance Pro</span>
+                    </div>
+                    <p class="text-gray-400 mt-2">Your Health Companion</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400">&copy; 2023 BodyBalance Pro. All rights reserved.</p>
+                    <div class="flex justify-center md:justify-end space-x-6 mt-4">
+                        <a href="privacy-policy.html" class="text-gray-400 hover:text-white transition">Privacy Policy</a>
+                        <a href="terms-of-service.html" class="text-white font-semibold">Terms of Service</a>
+                        <a href="support.html" class="text-gray-400 hover:text-white transition">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fade-in animations
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(element => {
+                fadeInObserver.observe(element);
+            });
+
+            // Set active tab based on current page
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage) {
+                    link.classList.add('active-tab');
+                } else {
+                    link.classList.remove('active-tab');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
